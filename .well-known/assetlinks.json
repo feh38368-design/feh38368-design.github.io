@@ -1,1 +1,9 @@
 
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "com.wizzy.snake",
+        "sha256_cert_fingerprints": ["CF:92:B2:02:EC:A0:D6:E1:A8:87:7B:D2:ED:B8:89:43:00:CA:6E:AF:34:A5:CB:B6:28:51:59:75:42:85:71:BC"]
+      }
+    }]
