@@ -1,9 +1,11 @@
-
 [{
-      "relation": ["delegate_permission/common.handle_all_urls"],
-      "target": {
-        "namespace": "android_app",
-        "package_name": "com.wizzy.snake",
-        "sha256_cert_fingerprints": ["CF:92:B2:02:EC:A0:D6:E1:A8:87:7B:D2:ED:B8:89:43:00:CA:6E:AF:34:A5:CB:B6:28:51:59:75:42:85:71:BC"]
-      }
-    }]
+  "relation": ["delegate_permission/common.handle_all_urls"],
+  "target": {
+    "namespace": "android_app",
+    "package_name": "com.wizzy.snake",
+    "sha256_cert_fingerprints": [
+      "CF:92:B2:02:EC:A0:D6:E1:A8:87:7B:D2:ED:B8:89:43:00:CA:6E:AF:34:A5:CB:B6:28:51:59:75:42:85:71:BC",
+      "71:59:39:91:08:53:45:5E:57:71:A7:32:78:FB:79:FE:11:10:9D:FB:53:0B:C8:51:6D:00:B5:3C:D4:08:97:1D"
+    ]
+  }
+}]
